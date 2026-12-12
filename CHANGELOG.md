@@ -1,5 +1,11 @@
 # ElvUI HoldToCastFix (Forever)
 
+## v1.0.1
+
+- fix: bar 1 keybinds in a form or stance (Druid forms, Warrior stances, Rogue stealth) could cast the spell from the normal bar instead of the form's bar. The addon now puts Blizzard's bar 1 buttons on the same page ElvUI is showing, including when the form changes in combat
+- fix: bar 1 keybinds are no longer re-applied while in a vehicle when ElvUI rebuilds its bindings
+- change: bar 1 paging conditions are evaluated in the same order ElvUI uses, so manual bar switching takes priority over class paging as it does in ElvUI
+
 ## v1.0.0
 
 - new: first WoW: Forever release (interface 16001), ported from ElvUI HoldToCastFix v1.9.0

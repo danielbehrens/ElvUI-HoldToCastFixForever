@@ -2,7 +2,7 @@
 ## Title: ElvUI HoldToCastFix |cfd9b9b9bForever|r
 ## Notes: Fixes Press and Hold Casting for ElvUI action bar buttons on WoW: Forever by routing keybinds to Blizzard's native ActionButton frames.
 ## Author: HoldToCastFix
-## Version: 1.0.0
+## Version: 1.0.1
 ## SavedVariables: HoldToCastFixDB
 ## RequiredDeps: ElvUI
 ## Group: ElvUI
