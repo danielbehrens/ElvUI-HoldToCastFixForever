@@ -3,6 +3,7 @@
 ## v1.0.0
 
 - new: first WoW: Forever release (interface 16001), ported from ElvUI HoldToCastFix v1.9.0
+- fix: the minimap icon now sits on the edge of the minimap whatever its size or shape (it used to land on top of ElvUI's square minimap)
 - change: bar index lookups use `C_ActionBar` first, so vehicle / override / possess / temporary shapeshift bars are always detected
 - change: hold-to-cast on bar 1 is paused for any ElvUI paging the game engine does not follow, not only modifier paging. This covers ElvUI's Forever default for Priest (`[form:1] 7`, Shadowform)
 
