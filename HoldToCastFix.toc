@@ -17,6 +17,7 @@
 ## Category-koKR: UI 개편
 ## Category-zhCN: UI重构
 ## Category-zhTW: UI重構
+## X-Curse-Project-ID: 1869503
 
 Core.lua
 Config.lua
